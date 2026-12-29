@@ -1,0 +1,89 @@
+{
+ "version": "64",
+ "notes": "<!-- NOVEDADES.md -->\n# Novedades de Gravilla RC\n\n## 64 — 2026-12-29\n- **Se actualiza solo** en PC y Android, con el mismo sistema que los demás programas: Opciones › Actualizaciones. Guarda copia de lo anterior y deja volver atrás.\n\n## 63 — 2026-12-29\n- El fondo de los charcos ya no brilla: el reflejo está solo en la superficie.\n- «Salir» es siempre el último botón, a todo el ancho.\n- Se ve qué gráfica está en uso y, en PC, se puede pedir la potente. El programa de PC guarda un registro.\n\n## 61 — 2026-12-29\n- Arranque mucho más rápido en Windows y rótulos más breves.\n\n## 58 — 2026-12-29\n- Repeticiones: ver, guardar y abrir partidas. Mirar la carrera al quedar eliminado.\n- Modo libre con amigos. Aviso de sentido contrario.\n- Menús en mayúsculas inclinadas; menú del visor nítido y siempre delante.\n- Suelo sin repeticiones, bordes de tubo embarrado.\n",
+ "updater": "py-installer 1.7.4 (formato)",
+ "files": {
+  "index.html": {
+   "sha256": "dfd810603b16ff4dbad46addf68b9eaac862ed2ff3db9a4e0dd923c072f6006a",
+   "size": 1651267
+  },
+  "principal.cjs": {
+   "sha256": "3dbb59e33a434d53472053c6cfba025e499e2f0410ca46d686b5febcd07c520f",
+   "size": 8133
+  },
+  "fuentes/barlow-400.woff2": {
+   "sha256": "5b20bba5a57065d81b2e01f0f0ab3f64448e8c5a1bde875fdb2aaadd77eff83d",
+   "size": 21340
+  },
+  "fuentes/barlow-500.woff2": {
+   "sha256": "00428572dc56b3f18263d9c3304ecf7560aa8a98559ee6e94581e56559ad7603",
+   "size": 21040
+  },
+  "fuentes/barlow-600.woff2": {
+   "sha256": "1b1776f7ffb134700adea802aee3c0b01e1fd7314a7f6a8edf1857db445b43b3",
+   "size": 21876
+  },
+  "fuentes/condensed-600.woff2": {
+   "sha256": "19ab0af84e88287a611cb76336a01de123ac66bedd9d25a73b11148b1d749a82",
+   "size": 21392
+  },
+  "fuentes/condensed-700.woff2": {
+   "sha256": "82835afddb249de51f1901adec4c6ac1054a288075580dfab2cfa1ea01e4a31c",
+   "size": 21644
+  },
+  "fuentes/condensed-800i.woff2": {
+   "sha256": "a6126610a6260b0019e8b34410276a718be630e420d70fb40a2b95e12bb40dc4",
+   "size": 22840
+  },
+  "musica/arcen-1.mp3": {
+   "sha256": "35134786ba312980e91ccce9d58e14f22fae9d8efde95cbfba1fabdb22d4460b",
+   "size": 4570845,
+   "url": "../musica/arcen-1.mp3"
+  },
+  "musica/arcen-2.mp3": {
+   "sha256": "4ab4f980936bfcd86361e5e7a518b5ed99a02c352de08359b4bcce81f7bc37ea",
+   "size": 5115597,
+   "url": "../musica/arcen-2.mp3"
+  },
+  "musica/cuneta-1.mp3": {
+   "sha256": "d0b6b2e1a9fb206d987de88ea258f8df6fee823e642d8b759a3ee7823a5acff8",
+   "size": 3885165,
+   "url": "../musica/cuneta-1.mp3"
+  },
+  "musica/cuneta-2.mp3": {
+   "sha256": "240439120857a2003d553295a752625bb6a247f83883df6ebf9882e5aecd8bb9",
+   "size": 3244653,
+   "url": "../musica/cuneta-2.mp3"
+  },
+  "musica/luces-1.mp3": {
+   "sha256": "7f8617c0a0a1529a7cb1631710c2f976e1a72104baf8203e4d211f5fd526eacd",
+   "size": 3274821,
+   "url": "../musica/luces-1.mp3"
+  },
+  "musica/luces-2.mp3": {
+   "sha256": "a2c3660466172fd30945d1457f426e495170701d1c826d14507c319a53b755ef",
+   "size": 4066029,
+   "url": "../musica/luces-2.mp3"
+  },
+  "musica/rasante-1.mp3": {
+   "sha256": "37d3b30e113e8877aa266c98c71d6066e54fcdc1b2bda407f2862d5c1f9c2f88",
+   "size": 4844013,
+   "url": "../musica/rasante-1.mp3"
+  },
+  "musica/rasante-2.mp3": {
+   "sha256": "1aec8dc0e139330201e5f2503ea89821ea795dfe2a8b45b4391303c7208a5dc7",
+   "size": 5550429,
+   "url": "../musica/rasante-2.mp3"
+  },
+  "musica/tierra-1.mp3": {
+   "sha256": "b904a9b24903fc654222ef346b42507c139451e3fc98ba4cdaed393f6979f345",
+   "size": 3794349,
+   "url": "../musica/tierra-1.mp3"
+  },
+  "musica/tierra-2.mp3": {
+   "sha256": "1d1a0d4cd2389678e8bb324249e38153029e576f2c7ab65839b549ee9786ad23",
+   "size": 4476525,
+   "url": "../musica/tierra-2.mp3"
+  }
+ }
+}
