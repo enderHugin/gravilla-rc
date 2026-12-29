@@ -1,6 +1,14 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 67 — 2026-12-30
+- **Suelo con bulto:** césped de briznas, terrones y piedras, sin que se note la repetición.
+- **Llegar tarde a una sala:** miras la carrera y corres en la siguiente; en modo libre entras a conducir al momento.
+- **Canciones:** se pueden escuchar todas en Opciones › Canciones.
+- **Rivales automáticos** en todos los modos: a solas, en sala y en modo libre, en Carrera › Reglas.
+- Daños más suaves: los toques ya no marcan la carrocería.
+- Salir a media carrera pide confirmación.
+
 ## 66 — 2026-12-30
 - **El barro mancha de verdad:** charcos y ruedas que patinan ensucian el coche, con el color de cada suelo, y sigue sucio al volver al menú. La balsa lo lava.
 - Reiniciar pone la otra versión de la canción que sonaba.
