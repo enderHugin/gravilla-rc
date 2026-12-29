@@ -1,6 +1,9 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 65 — 2026-12-29
+- **Música nueva:** Main Riff en carrera y Golden Hour Theme en el menú, dos versiones de cada una. Sustituyen a Cambio de rasante y Last Sunset Light.
+
 ## 64 — 2026-12-29
 - **Se actualiza solo** en PC y Android, con el mismo sistema que los demás programas: Opciones › Actualizaciones. Guarda copia de lo anterior y deja volver atrás.
 

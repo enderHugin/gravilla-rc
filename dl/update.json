@@ -1,11 +1,11 @@
 {
- "version": "64",
- "notes": "<!-- NOVEDADES.md -->\n# Novedades de Gravilla RC\n\n## 64 — 2026-12-29\n- **Se actualiza solo** en PC y Android, con el mismo sistema que los demás programas: Opciones › Actualizaciones. Guarda copia de lo anterior y deja volver atrás.\n\n## 63 — 2026-12-29\n- El fondo de los charcos ya no brilla: el reflejo está solo en la superficie.\n- «Salir» es siempre el último botón, a todo el ancho.\n- Se ve qué gráfica está en uso y, en PC, se puede pedir la potente. El programa de PC guarda un registro.\n\n## 61 — 2026-12-29\n- Arranque mucho más rápido en Windows y rótulos más breves.\n\n## 58 — 2026-12-29\n- Repeticiones: ver, guardar y abrir partidas. Mirar la carrera al quedar eliminado.\n- Modo libre con amigos. Aviso de sentido contrario.\n- Menús en mayúsculas inclinadas; menú del visor nítido y siempre delante.\n- Suelo sin repeticiones, bordes de tubo embarrado.\n",
+ "version": "65",
+ "notes": "<!-- NOVEDADES.md -->\n# Novedades de Gravilla RC\n\n## 65 — 2026-12-29\n- **Música nueva:** Main Riff en carrera y Golden Hour Theme en el menú, dos versiones de cada una. Sustituyen a Cambio de rasante y Last Sunset Light.\n\n## 64 — 2026-12-29\n- **Se actualiza solo** en PC y Android, con el mismo sistema que los demás programas: Opciones › Actualizaciones. Guarda copia de lo anterior y deja volver atrás.\n\n## 63 — 2026-12-29\n- El fondo de los charcos ya no brilla: el reflejo está solo en la superficie.\n- «Salir» es siempre el último botón, a todo el ancho.\n- Se ve qué gráfica está en uso y, en PC, se puede pedir la potente. El programa de PC guarda un registro.\n\n## 61 — 2026-12-29\n- Arranque mucho más rápido en Windows y rótulos más breves.\n\n## 58 — 2026-12-29\n- Repeticiones: ver, guardar y abrir partidas. Mirar la carrera al quedar eliminado.\n- Modo libre con amigos. Aviso de sentido contrario.\n- Menús en mayúsculas inclinadas; menú del visor nítido y siempre delante.\n- Suelo sin repeticiones, bordes de tubo embarrado.\n",
  "updater": "py-installer 1.7.4 (formato)",
  "files": {
   "index.html": {
-   "sha256": "dfd810603b16ff4dbad46addf68b9eaac862ed2ff3db9a4e0dd923c072f6006a",
-   "size": 1651267
+   "sha256": "cbfe26f9df4c1ea8a79571a8963a2ca27595d2e3987a8699a16620f810ff1e3f",
+   "size": 1651238
   },
   "principal.cjs": {
    "sha256": "3dbb59e33a434d53472053c6cfba025e499e2f0410ca46d686b5febcd07c520f",
@@ -55,25 +55,25 @@
    "size": 3244653,
    "url": "../musica/cuneta-2.mp3"
   },
-  "musica/luces-1.mp3": {
-   "sha256": "7f8617c0a0a1529a7cb1631710c2f976e1a72104baf8203e4d211f5fd526eacd",
-   "size": 3274821,
-   "url": "../musica/luces-1.mp3"
+  "musica/dorada-1.mp3": {
+   "sha256": "4772e2ddfd8fc42bd5b767fd165fd51f2daf2faf1078ca4079818a949cb2e3e5",
+   "size": 2508096,
+   "url": "../musica/dorada-1.mp3"
   },
-  "musica/luces-2.mp3": {
-   "sha256": "a2c3660466172fd30945d1457f426e495170701d1c826d14507c319a53b755ef",
-   "size": 4066029,
-   "url": "../musica/luces-2.mp3"
+  "musica/dorada-2.mp3": {
+   "sha256": "3892d442d8e0b49dc3757753123c785989d8c560bdd3f6d3c19d6a8d6d74c7a5",
+   "size": 2126424,
+   "url": "../musica/dorada-2.mp3"
   },
-  "musica/rasante-1.mp3": {
-   "sha256": "37d3b30e113e8877aa266c98c71d6066e54fcdc1b2bda407f2862d5c1f9c2f88",
-   "size": 4844013,
-   "url": "../musica/rasante-1.mp3"
+  "musica/riff-1.mp3": {
+   "sha256": "4a83daa7b69be87c093216eca9c4fea6998148d05c5a00a3005534e328111850",
+   "size": 3920496,
+   "url": "../musica/riff-1.mp3"
   },
-  "musica/rasante-2.mp3": {
-   "sha256": "1aec8dc0e139330201e5f2503ea89821ea795dfe2a8b45b4391303c7208a5dc7",
-   "size": 5550429,
-   "url": "../musica/rasante-2.mp3"
+  "musica/riff-2.mp3": {
+   "sha256": "0f38e60795d0ec5e0a25ae83bc217e8777cc8a492d905b325b2b846a38d9981c",
+   "size": 2880336,
+   "url": "../musica/riff-2.mp3"
   },
   "musica/tierra-1.mp3": {
    "sha256": "b904a9b24903fc654222ef346b42507c139451e3fc98ba4cdaed393f6979f345",
