@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 66 — 2026-12-30
+- **El barro mancha de verdad:** charcos y ruedas que patinan ensucian el coche, con el color de cada suelo, y sigue sucio al volver al menú. La balsa lo lava.
+- Reiniciar pone la otra versión de la canción que sonaba.
+- En el iPad, la × de pantalla completa ya no tapa el título.
+
 ## 65 — 2026-12-29
 - **Música nueva:** Main Riff en carrera y Golden Hour Theme en el menú, dos versiones de cada una. Sustituyen a Cambio de rasante y Last Sunset Light.
 
