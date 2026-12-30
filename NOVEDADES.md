@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 71 — 2026-12-30
+- **Extras**, apartado nuevo del menú, con la música y los fondos de pantalla.
+- **Fondos de pantalla** en alta calidad, en horizontal y en vertical.
+- **Música con carreras de fondo:** toca una canción y el menú se aparta. Los coches corren por los circuitos con cámaras de televisión.
+
 ## 70 — 2026-12-30
 - Prueba de fps con resultados guardados en el aparato: Opciones › Gráficos.
 - Mejoras internas.
