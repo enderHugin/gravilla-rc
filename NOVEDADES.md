@@ -1,6 +1,12 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 68 — 2026-12-30
+- **Repeticiones también en sala**, al acabar la carrera.
+- **Las seis últimas partidas se guardan solas** en el aparato: Carrera › Repeticiones.
+- **Medir este aparato**, en Opciones › Gráficos: dice qué parte de la imagen le cuesta más.
+- Noche más ligera en tabletas y móviles.
+
 ## 67 — 2026-12-30
 - **Suelo con bulto:** césped de briznas, terrones y piedras, sin que se note la repetición.
 - **Llegar tarde a una sala:** miras la carrera y corres en la siguiente; en modo libre entras a conducir al momento.
