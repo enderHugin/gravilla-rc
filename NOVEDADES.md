@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 73 — 2026-12-30
+- **Arreglada una fuga de memoria gráfica:** cambiar de circuito o de tiempo iba llenando la memoria hasta agotarla.
+- **Los faros de los rivales también alumbran** en tabletas y móviles.
+- La prueba completa mide varios valores de cada ajuste.
+
 ## 72 — 2026-12-30
 - **Prueba completa de fps** en Opciones › Gráficos: recorre sola circuitos, tiempos y ajustes, y dice qué navegador se usó.
 - Noches más ligeras en tabletas y móviles.
