@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 72 — 2026-12-30
+- **Prueba completa de fps** en Opciones › Gráficos: recorre sola circuitos, tiempos y ajustes, y dice qué navegador se usó.
+- Noches más ligeras en tabletas y móviles.
+
 ## 71 — 2026-12-30
 - **Extras**, apartado nuevo del menú, con la música y los fondos de pantalla.
 - **Fondos de pantalla** en alta calidad, en horizontal y en vertical.
