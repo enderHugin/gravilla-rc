@@ -1,6 +1,9 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 69 — 2026-12-30
+- **Nieve:** cuarto tiempo para todos los circuitos. Copos, suelo y árboles nevados, rodada a la vista, menos agarre y rivales más prudentes.
+
 ## 68 — 2026-12-30
 - **Repeticiones también en sala**, al acabar la carrera.
 - **Las seis últimas partidas se guardan solas** en el aparato: Carrera › Repeticiones.
