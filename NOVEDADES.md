@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 75 — 2026-12-30
+- **La pantalla ya no se apaga** durante la prueba completa ni mientras se corre, también con mando.
+- La prueba completa empieza con un toque, no hereda los ajustes de cada navegador y, si el aparato no aguanta, baja el listón y sigue sola.
+- El informe dice en qué momento exacto falla la gráfica.
+
 ## 74 — 2026-12-30
 - **Los resultados de las pruebas de fps se pueden enviar** con un botón, o solos si se abren con un enlace de prueba. Solo viajan el aparato, el navegador y los fps.
 - La prueba completa sigue sola si la página se cae por memoria, espera si se apaga la pantalla y dice cuánto falta.
