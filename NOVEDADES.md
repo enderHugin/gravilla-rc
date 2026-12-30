@@ -1,6 +1,9 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 76 — 2026-12-30
+- **Otra fuga de memoria arreglada:** los dibujos de coches y carteles se acumulaban, más de 20 MB por carrera. En iPad acababa tumbando la gráfica.
+
 ## 75 — 2026-12-30
 - **La pantalla ya no se apaga** durante la prueba completa ni mientras se corre, también con mando.
 - La prueba completa empieza con un toque, no hereda los ajustes de cada navegador y, si el aparato no aguanta, baja el listón y sigue sola.
