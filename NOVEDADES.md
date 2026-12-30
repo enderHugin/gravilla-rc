@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 77 — 2026-12-30
+- **iPad y iPhone van bastante más fluidos:** el acabado directo era el lento. Ahora usan el de cine, también si tenías ajustes a medida.
+- **La gráfica del iPad ya no debería caerse:** los materiales se preparan por tandas y no se acumulan.
+- La prueba completa descuenta el calentamiento del aparato y compara cada ajuste con lo que daba en ese momento.
+
 ## 76 — 2026-12-30
 - **Otra fuga de memoria arreglada:** los dibujos de coches y carteles se acumulaban, más de 20 MB por carrera. En iPad acababa tumbando la gráfica.
 
