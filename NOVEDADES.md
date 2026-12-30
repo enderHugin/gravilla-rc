@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 74 — 2026-12-30
+- **Los resultados de las pruebas de fps se pueden enviar** con un botón, o solos si se abren con un enlace de prueba. Solo viajan el aparato, el navegador y los fps.
+- La prueba completa sigue sola si la página se cae por memoria, espera si se apaga la pantalla y dice cuánto falta.
+
 ## 73 — 2026-12-30
 - **Arreglada una fuga de memoria gráfica:** cambiar de circuito o de tiempo iba llenando la memoria hasta agotarla.
 - **Los faros de los rivales también alumbran** en tabletas y móviles.
