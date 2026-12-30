@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 70 — 2026-12-30
+- Prueba de fps con resultados guardados en el aparato: Opciones › Gráficos.
+- Mejoras internas.
+
 ## 69 — 2026-12-30
 - **Nieve:** cuarto tiempo para todos los circuitos. Copos, suelo y árboles nevados, rodada a la vista, menos agarre y rivales más prudentes.
 
