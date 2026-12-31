@@ -1,6 +1,15 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 78 — 2026-12-31
+- **Ranking mundial con apodos:** los mejores tiempos de cada circuito, de siempre y de la semana. El récord a batir se ve en el menú, en carrera, en la pausa y al acabar.
+- **Corre contra el récord:** en contrarreloj eliges de fantasma al primero, a ti o a los dos, y ves en directo cuánto les llevas.
+- **Mejores vueltas, en Extras:** míralas como una repetición, contigo de fantasma, y cambia de coche cuando quieras.
+- **Nadie rueda antes del «¡Ya!»:** en La Cantera, los últimos de la parrilla se iban cuesta abajo. Parado y sin gas, el coche ya no se escurre.
+- **La noche tiene más luz propia:** la lluvia, la nieve, el polvo y las salpicaduras casi no se ven a oscuras y brillan ante los faros y las torres.
+- **Extras se maneja con el dedo:** arrastra para cambiar de foto o de canción. El reproductor ya no se esconde y tiene barra de progreso.
+- Iconos en la pausa, las repeticiones y el ranking. La barra de la repetición ya no cambia de largo.
+
 ## 77 — 2026-12-30
 - **iPad y iPhone van bastante más fluidos:** el acabado directo era el lento. Ahora usan el de cine, también si tenías ajustes a medida.
 - **La gráfica del iPad ya no debería caerse:** los materiales se preparan por tandas y no se acumulan.
