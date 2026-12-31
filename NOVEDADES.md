@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 86 — 2026-12-31
+- **Los límites de la pista se ven**, sobre todo de noche: el tubo del borde lleva tramos blancos con cinta reflectante, que devuelve la luz de los faros. En las curvas van más seguidos.
+- **Ranking:** en lugar de «Tú» o «tuyo» sale el nombre de quien lo logró.
+- **Multijugador:** queda claro que se juega desde cualquier sitio, sin compartir wifi. El modo con un PC de servidor, para cuando no hay internet, pasa a un desplegable.
+
 ## 85 — 2026-12-31
 - **Menú más claro, de siete pestañas a cinco:** Carrera, Multijugador, AR y VR, Opciones y Extras.
 - **Reglaje** está ahora en Carrera, debajo de Coche, y dice de un vistazo si es el de fábrica. En plena carrera sigue en la pausa, dentro de Opciones.
