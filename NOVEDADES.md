@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 87 — 2026-12-31
+- **HoF & Extras:** la pestaña se abre con el salón de la fama. Arriba, los pilotos: manda quien tiene más récords y, a igualdad, más podios. Debajo, cada circuito con su dueño, el más reciente primero; y los que siguen sin dueño, para ir a por ellos de un toque. De siempre o de esta semana.
+- **Música y fondos de pantalla** pasan a un desplegable, Extras.
+
 ## 86 — 2026-12-31
 - **Los límites de la pista se ven**, sobre todo de noche: el tubo del borde lleva tramos blancos con cinta reflectante, que devuelve la luz de los faros. En las curvas van más seguidos.
 - **Ranking:** en lugar de «Tú» o «tuyo» sale el nombre de quien lo logró.
