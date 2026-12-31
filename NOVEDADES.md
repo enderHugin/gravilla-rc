@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 84 — 2026-12-31
+- **Cuneta I** es la música del menú. En Opciones › Sonido puedes poner cualquier otra canción, o ninguna.
+- **Volumen en el reproductor** de Extras, con botón de silencio. Es suyo: no cambia el del resto del juego. Con teclado, flechas arriba y abajo.
+
 ## 83 — 2026-12-31
 - **Las canciones de Extras suenan siempre**, aunque tengas la música a cero en el resto del juego. Era la causa de que se quedaran en 0:00.
 - **Música en el menú:** en Opciones › Sonido eliges cuál suena, o ninguna, aparte de la de carrera.
