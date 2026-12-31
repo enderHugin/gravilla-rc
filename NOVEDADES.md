@@ -1,6 +1,9 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 82 — 2026-12-31
+- **Música que se quedaba en 0:00:** arranca con el primer toque y, si la canción no llega o no anda, el juego lo intenta por otra vía. Si aun así no suena, el reproductor dice por qué.
+
 ## 81 — 2026-12-31
 - **Aviso de versión nueva en el navegador:** si tienes la página abierta desde antes, sale un botón en el menú que la actualiza. En PC y Android ya se hacía solo.
 
