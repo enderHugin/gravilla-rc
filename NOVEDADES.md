@@ -1,6 +1,13 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 89 — 2026-12-31
+- **El reproductor de Extras funciona como el de cualquier aplicación de música:** la canción sigue al cambiar de aplicación o bloquear la pantalla, y el sistema enseña título, carátula y botones (pausa, anterior, siguiente y el punto de la canción). También con las teclas multimedia y los auriculares. Si otra aplicación pone su sonido, se queda en pausa.
+- **Carátulas** para las ocho canciones, hechas con fotos del juego.
+- **En iPhone y iPad**, dentro del reproductor el volumen se cambia con los botones del aparato.
+- **La aplicación de Android** lo hace también, con su propia pieza: hay que instalar la nueva una vez.
+- **Pantalla dividida:** con ese apartado abierto, el botón grande del menú es «Empezar los dos».
+
 ## 88 — 2026-12-31
 - **Pantalla dividida para dos jugadores**, en Multijugador: cada uno en su mitad, con su cámara, su marcador y su coche. Con dos mandos, con un mando y el teclado, o los dos con el teclado (flechas y W A S D). En una tableta, uno con los dedos y otro con un mando. La pantalla se parte arriba y abajo o lado a lado, y podéis añadir hasta tres rivales.
 - **El reproductor de Extras ya no se sale al menú** cuando cambias de ventana: la canción sigue.
