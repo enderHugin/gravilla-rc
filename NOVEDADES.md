@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 83 — 2026-12-31
+- **Las canciones de Extras suenan siempre**, aunque tengas la música a cero en el resto del juego. Era la causa de que se quedaran en 0:00.
+- **Música en el menú:** en Opciones › Sonido eliges cuál suena, o ninguna, aparte de la de carrera.
+
 ## 82 — 2026-12-31
 - **Música que se quedaba en 0:00:** arranca con el primer toque y, si la canción no llega o no anda, el juego lo intenta por otra vía. Si aun así no suena, el reproductor dice por qué.
 
