@@ -1,6 +1,9 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 81 — 2026-12-31
+- **Aviso de versión nueva en el navegador:** si tienes la página abierta desde antes, sale un botón en el menú que la actualiza. En PC y Android ya se hacía solo.
+
 ## 80 — 2026-12-31
 - **Diecinueve fotos nuevas en Extras**, hechas con el propio juego: primeros planos, saltos, barridos, retratos y mucha noche. Para ordenador y para móvil.
 - Las pancartas se leen por las dos caras: antes, vistas desde atrás, las letras salían del revés.
