@@ -1,6 +1,10 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 88 — 2026-12-31
+- **Pantalla dividida para dos jugadores**, en Multijugador: cada uno en su mitad, con su cámara, su marcador y su coche. Con dos mandos, con un mando y el teclado, o los dos con el teclado (flechas y W A S D). En una tableta, uno con los dedos y otro con un mando. La pantalla se parte arriba y abajo o lado a lado, y podéis añadir hasta tres rivales.
+- **El reproductor de Extras ya no se sale al menú** cuando cambias de ventana: la canción sigue.
+
 ## 87 — 2026-12-31
 - **HoF & Extras:** la pestaña se abre con el salón de la fama. Arriba, los pilotos: manda quien tiene más récords y, a igualdad, más podios. Debajo, cada circuito con su dueño, el más reciente primero; y los que siguen sin dueño, para ir a por ellos de un toque. De siempre o de esta semana.
 - **Música y fondos de pantalla** pasan a un desplegable, Extras.
