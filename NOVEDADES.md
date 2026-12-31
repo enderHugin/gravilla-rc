@@ -1,6 +1,12 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 79 — 2026-12-31
+- **Tu vuelta ya entra en el ranking aunque el aparato vaya lento:** por debajo de 20 fps el juego iba a cámara lenta y la descartaba. Ahora corre a su velocidad real.
+- Si una vuelta no cuenta, dice por qué. Y si haces un récord sin apodo, se guarda y te lo pide al volver al menú.
+- **Salón de la fama:** todos los circuitos con su dueño. Toca el récord en el menú, en carrera, en la pausa o al acabar para verlo.
+- **Música nueva:** Primera órbita en el menú e Interferencia en carrera. Sustituyen a Golden Hour Theme y Main Riff.
+
 ## 78 — 2026-12-31
 - **Ranking mundial con apodos:** los mejores tiempos de cada circuito, de siempre y de la semana. El récord a batir se ve en el menú, en carrera, en la pausa y al acabar.
 - **Corre contra el récord:** en contrarreloj eliges de fantasma al primero, a ti o a los dos, y ves en directo cuánto les llevas.
