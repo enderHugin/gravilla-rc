@@ -1,6 +1,11 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 80 — 2026-12-31
+- **Diecinueve fotos nuevas en Extras**, hechas con el propio juego: primeros planos, saltos, barridos, retratos y mucha noche. Para ordenador y para móvil.
+- Las pancartas se leen por las dos caras: antes, vistas desde atrás, las letras salían del revés.
+- Quitado un cuadrado blanco que tapaba el centro de cada miniatura de Extras y salía delante de cada repetición guardada. Venía de la 78.
+
 ## 79 — 2026-12-31
 - **Tu vuelta ya entra en el ranking aunque el aparato vaya lento:** por debajo de 20 fps el juego iba a cámara lenta y la descartaba. Ahora corre a su velocidad real.
 - Si una vuelta no cuenta, dice por qué. Y si haces un récord sin apodo, se guarda y te lo pide al volver al menú.
