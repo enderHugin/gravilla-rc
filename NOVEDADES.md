@@ -1,6 +1,12 @@
 <!-- NOVEDADES.md -->
 # Novedades de Gravilla RC
 
+## 85 — 2026-12-31
+- **Menú más claro, de siete pestañas a cinco:** Carrera, Multijugador, AR y VR, Opciones y Extras.
+- **Reglaje** está ahora en Carrera, debajo de Coche, y dice de un vistazo si es el de fábrica. En plena carrera sigue en la pausa, dentro de Opciones.
+- **AR y VR**, juntos: eliges dónde ves la carrera (en pantalla, en tu suelo o en un visor) y salen solo sus ajustes. La cámara también está ahí.
+- **Juntos** pasa a ser **Multijugador**, y **Perfiles**, **Ajustes guardados**, dentro de Opciones.
+
 ## 84 — 2026-12-31
 - **Cuneta I** es la música del menú. En Opciones › Sonido puedes poner cualquier otra canción, o ninguna.
 - **Volumen en el reproductor** de Extras, con botón de silencio. Es suyo: no cambia el del resto del juego. Con teclado, flechas arriba y abajo.
